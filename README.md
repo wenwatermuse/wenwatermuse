@@ -10,7 +10,7 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
 
 ## Projects & Links
 - **[MMW22 — Mental Math for the Wen Kids for fun](https://github.com/wenwatermuse/MMW22)**: A fun R Shiny web app for daily mental math practice.
-- **Personal Website / Blog**: [here for now](http://github.com/wenwatermuse/wenwatermuse/)
+- **Personal Website / Blog**: [here for now](https://github.com/wenwatermuse)
 - **Podcast**: [潮.信 Faith & Buzz](https://podcastaddict.com/podcast/faith-buzz/7383135)
 
 
