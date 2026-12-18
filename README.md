@@ -2,6 +2,7 @@
 
 This is Joshua. Welcome to my GitHub page! Here I share small web apps, family learning projects, and tools I'm building.
 
+<br>
 
 ## About Me
 - A loving dad and nice person
@@ -9,12 +10,14 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
 - Building interactive apps that help life and work  
 - Interested in reading, investing, and lifelong learning
 
+<br>
 
 ## Projects & Links
 - **[MMW22 — Mental Math for the Wen Kids for fun](https://01a28b38-9211-3c62-afea-6ec687a45ca4.share.connect.posit.cloud/)**: A fun R Shiny web app for daily mental math practice.
 - **Personal Website / Blog**: [here for now](https://github.com/wenwatermuse)
 - **Podcast**: [潮.信 Faith & Buzz](https://podcastaddict.com/podcast/faith-buzz/7383135)
 
+<br>
 
 ## Connect & Contact
 - **Email**: [ryangege@outlook.com](mailto:ryangege@outlook.com)
@@ -22,7 +25,7 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
 - **Feedback / Questions**: Feel free to open an [Issue](https://github.com/wenwatermuse/wenwatermuse/issues) here on GitHub!
 
 
-
+<br>
 
 <!--
 **wenwatermuse/wenwatermuse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
