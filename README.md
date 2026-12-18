@@ -5,7 +5,7 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
 <br>
 
 ## About Me
-- AI describes me as "Analytical without being cold, and idealistic without being naive"
+- AI: "Analytical without being cold, and idealistic without being naive"
 - Believe in God and purpose-driven work
 - Building interactive apps that help life and work  
 - Interested in reading, investing, and lifelong learning
