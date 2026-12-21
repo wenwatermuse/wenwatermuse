@@ -1,3 +1,4 @@
+<img width="2048" height="2048" alt="Gemini_Generated_Image_0d318682" src="https://github.com/user-attachments/assets/1a3242a2-296a-4900-aff5-b7fec180986b" />
 # Hi there 👋
 
 This is Joshua. Welcome to my GitHub page! Here I share small web apps, family learning projects, and tools I'm building.
