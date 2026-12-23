@@ -18,18 +18,17 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
   <tr>
     <td align="center" width="120">
        <a href="https://podcastaddict.com/podcast/faith-buzz/7383135" title="Listen to 潮·信 Faith & Buzz Podcast">
-    <img width="120" height="120" alt="Faith & Buzz" title="Listen to 潮·信 Faith & Buzz Podcast" src="https://github.com/user-attachments/assets/a8a7d280-c451-497d-b7a2-7f53204b30b9" /><br>
+    <img width="120" height="120" alt="Faith & Buzz" title="Listen to 潮·信 Faith & Buzz Podcast" src="https://github.com/user-attachments/assets/a8a7d280-c451-497d-b7a2-7f53204b30b9" />
   </a>
 </td>
     <td align="center" width="120">
   <a href="https://01a28b38-9211-3c62-afea-6ec687a45ca4.share.connect.posit.cloud/" title="R-Shiny app for mental math practce">
-   <img width="120" height="120" alt="upsampled_img_2683298788435828364" src="https://github.com/user-attachments/assets/f824fada-e4bb-42dc-ad23-0cc6677876d4" /><br>
+   <img width="120" height="120" alt="upsampled_img_2763113607224340072" src="https://github.com/user-attachments/assets/a60ba8d9-0161-4f30-9bc2-f693f33218cc" />
      </a>
     </td>
-     <td align="center" width="100">
-      <a href="LINK_4">
-        <img width="55" height="55" alt="Item 4" src="ICON_URL_4" /><br>
-        <sub><b>Item 4</b></sub>
+     <td align="center" width="120">
+      <a href="https://wenwatermuse.github.io/YOUR-REPO-NAME/" title="A small online game (Chinese version only)">
+        <img width="120" height="120" alt="Gemini_Generated_Image_eb0e7d74" src="https://github.com/user-attachments/assets/3903baa2-8b75-4d0a-87dc-b82b45e3a082" />
       </a>
     </td>
     <td align="center" width="100">
