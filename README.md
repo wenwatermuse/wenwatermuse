@@ -41,7 +41,7 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
     <td align="center" width="120"><a href="LINK_6"><img width="55" height="55" alt=" Thinking" src="ICON_URL_6" /><br><sub><b>To Be Announced</b></sub></a></td> 
     <td align="center" width="120"><a href="LINK_6"><img width="55" height="55" alt=" Thinking" src="ICON_URL_6" /><br><sub><b>To Be Announced</b></sub></a></td>
     <td align="center" width="120"><a href="LINK_6"><img width="55" height="55" alt=" Thinking" src="ICON_URL_6" /><br><sub><b>To Be Announced</b></sub></a></td>
-    <td align="center" width="120"><a href="LINK_6"><img width="55" height="55" alt=" Thinking" src="ICON_URL_6" /><br><sub><b>To Be Announced</b></sub></a></td>
+    <td align="center" width="120"><a href="LINK_6"><img width="55" height="55" alt=" ..." src="ICON_URL_6" /><br><sub><b>...</b></sub></a></td>
   </tr>
 
  
