@@ -17,12 +17,12 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
   <!-- Row 1 -->
   <tr>
     <td align="center" width="120">
-       <a href="https://podcastaddict.com/podcast/faith-buzz/7383135" title="Listen to 潮·信 Faith & Buzz Podcast">
+       <a href="https://podcastaddict.com/podcast/faith-buzz/7383135" target="_blank" title="Listen to 潮·信 Faith & Buzz Podcast">
     <img width="120" height="120" alt="Faith & Buzz" title="Listen to 潮·信 Faith & Buzz Podcast" src="https://github.com/user-attachments/assets/a8a7d280-c451-497d-b7a2-7f53204b30b9" />
   </a>
 </td>
     <td align="center" width="120">
-  <a href="https://01a28b38-9211-3c62-afea-6ec687a45ca4.share.connect.posit.cloud/" title="R-Shiny app for mental math practce">
+  <a href="https://01a28b38-9211-3c62-afea-6ec687a45ca4.share.connect.posit.cloud/" target="_blank" title="R-Shiny app for mental math practce">
    <img width="120" height="120" alt="upsampled_img_2763113607224340072" src="https://github.com/user-attachments/assets/a60ba8d9-0161-4f30-9bc2-f693f33218cc" />
      </a>
     </td>
