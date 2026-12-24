@@ -27,7 +27,7 @@ This is Joshua. Welcome to my GitHub page! Here I share small web apps, family l
      </a>
     </td>
      <td align="center" width="120">
-      <a href="https://wenwatermuse.github.io/YOUR-REPO-NAME/" title="A small online game (Chinese version only)">
+      <a href="https://wenwatermuse.github.io/jiawufantasy/FancyJiaWu_12242026.html" title="A small online game (Chinese version only)">
        <img width="120" height="120" alt="upsampled_img_12056038696664018715" src="https://github.com/user-attachments/assets/9482efc1-0769-4947-8fad-36bea3ae67ef" />
       </a>
     </td>
